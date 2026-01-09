@@ -1,0 +1,14 @@
+[project]
+name = "long-audio-transcriber"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+"fastapi",
+"uvicorn",
+    "faster-whisper",
+    "pydub",
+    "ffmpeg-python",
+    "tqdm"
+]
